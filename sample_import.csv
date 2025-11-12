@@ -1,0 +1,4 @@
+Student Name,Roll Number,Email,Phone,Department,CGPA,Company,Package,Placement Status
+John Doe,CS001,john.doe@email.com,1234567890,Computer Science,8.5,Tech Corp,12.5,Placed
+Jane Smith,IT002,jane.smith@email.com,9876543210,Information Technology,9.0,Software Inc,15.0,Placed
+Alex Wilson,CS003,alex.wilson@email.com,5555555555,Computer Science,7.8,,0,Not Placed 

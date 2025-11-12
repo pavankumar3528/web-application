@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Survey Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  padding: 2rem;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: #222;
+}
+
+#description {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+form {
+  background-color: white;
+  padding: 2rem;
+  max-width: 600px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 0.5rem;
+}
+
+button {
+  margin-top: 2rem;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+</style>
+  <h1 id="title">SURVEY FORM</h1>
+  <p id="description">Your feedback helps us improve our platform. Please fill out the form below.</p>
+
+  <form id="survey-form">
+    <!-- Name -->
+    <label id="name-label" for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+
+    <!-- Email -->
+    <label id="email-label" for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required />
+
+    <!-- Age -->
+    <label id="number-label" for="number">Age:</label>
+    <input type="number" id="number" name="number" placeholder="Enter your age" min="10" max="100" required />
+
+    <!-- Dropdown -->
+    <label for="dropdown">Which platform do you use the most?</label>
+    <select id="dropdown" name="platform">
+      <option value="web">Web</option>
+      <option value="mobile">Mobile</option>
+    </select>
+
+    <!-- Radio Buttons -->
+    <p>How satisfied are you with our service?</p>
+    <label><input type="radio" name="satisfaction" value="satisfied" /> Satisfied</label>
+    <label><input type="radio" name="satisfaction" value="neutral" /> Neutral</label>
+    <label><input type="radio" name="satisfaction" value="unsatisfied" /> Unsatisfied</label>
+
+    <!-- Checkboxes -->
+    <p>Which features do you use? (Check all that apply)</p>
+    <label><input type="checkbox" name="features" value="ui" /> UI</label>
+    <label><input type="checkbox" name="features" value="ux" /> UX</label>
+    <label><input type="checkbox" name="features" value="api" /> APIs</label>
+
+    <!-- Textarea -->
+    <p>Any additional comments:</p>
+    <textarea rows="5" cols="40" placeholder="Enter your comments here..."></textarea>
+
+    <!-- Submit Button -->
+    <button id="submit" type="submit">Submit</button>
+  </form>
+</body>
+</html>
